@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>しりとりスレッド | みんなでお話するにょ</title>
+  <link rel="stylesheet" href="https://content.lifeistech-lesson.jp/Curriculum_materials/Original/global.css" type="text/css">
+  <link rel="stylesheet" href="style.css" type="text/css">
+  <script src="initialize.js"></script>
+</head>
+<body>
+  <p>しりとりのスレだよ！！</p>
+
+  <section>
+    <h2>しりとりのルール</h2>
+    <p>
+      前の人の言葉の最後の文字からつなげてね！「ん」がついたら終わりだよ。<br>
+      最初の言葉：<strong>りんご</strong>
+    </p>
+  </section>
+
+  <section class="comment-container">
+    <h2>お前らのしりとり</h2>
+    <div class="frame">
+      <!-- 表示欄 -->
+      <div id="comments">
+        <!-- ここに入力内容が追加される -->
+      </div>
+      <!-- 送信フォーム -->
+      <form id="form">
+        <h3 class="comment-title">言葉を書く</h3>
+        <div class="form-frame">
+          <div class="form-fields">
+            <div class="form-field">
+              <label class="label-wrapper">名前</label>
+              <input class="name-input" id="name">
+            </div>
+            <div class="form-field">
+              <label class="label-wrapper">言葉</label>
+              <textarea class="comment-input" id="comment"></textarea>
+            </div>
+          </div>
+          <button type="button" class="submit-button" onclick="submitButton()">送信</button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- トップに戻るボタン -->
+  <p><a href="index.html" class="thread-btn">トップページに戻る</a></p>
+
+  <!-- フッター -->
+  <footer>
+    &copy; 2026 みんなでお話するにょ
+  </footer>
+
+  <!-- ここを shiritori にすることで、安価スレとコメントが混ざらない！ -->
+  <script>const PAGE_ID = "shiritori";</script>
+  <script src="script.js"></script>
+</body>
+</html>

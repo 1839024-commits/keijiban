@@ -1,0 +1,223 @@
+/* ===== ヘッダーのスタイル ===== */
+header {
+  background-image: url(images/お話.png);
+  padding: 150px;
+  background-size: cover;
+}
+
+h1 {
+  color: white;
+  font-size: 80px;
+  font-family: lobster;
+  text-align: center;
+  animation: zoom_in 2s ease-in-out forwards;
+  transform: scale(0.4);
+}
+/* ===== お店紹介のスタイル ===== */
+section {
+  background-color: #fffff0;
+  padding: 32px;
+}
+
+h2 {
+  color: #800000;
+  margin-bottom: 24px;
+}
+
+p {
+  margin-left: 32px;
+  margin-right: 32px;
+  font-size: 20px;
+}
+/* ===== コメント機能のスタイル ===== */
+.comment-container {
+  background-color: #ffdc7a;
+  padding: 32px;
+}
+
+h2 {
+  color: #800000;
+  margin-bottom: 24px;
+}
+
+.comment-set {
+  padding: 20px;
+  background-color: #ffffff;
+  border-radius: 8px;
+  margin-bottom: 12px;
+}
+
+.name-datetime-box {
+  display: flex;
+  align-items: center;
+}
+
+.name {
+  font-weight: bold;
+  color: #020303;
+  font-size: 16px;
+  margin-right: 12px;
+}
+
+.datetime {
+  color: #020303;
+  font-size: 14px;
+}
+
+.comment-text {
+  color: #020303;
+  font-size: 16px;
+  white-space: pre-wrap;
+  margin-top: 12px;
+}
+
+form {
+  border-radius: 12px;
+  background-color: #ffeebd;
+  padding: 20px;
+  margin-top: 24px;
+}
+
+.comment-title {
+  font-weight: bold;
+  color: #800000;
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.form-frame {
+  display: flex;
+  align-items: flex-end;
+}
+
+.form-fields {
+  padding-left: 12px;
+  flex-grow: 1;
+}
+
+.form-field {
+  display: flex;
+  margin-top: 12px;
+}
+
+.label-wrapper {
+  display: flex;
+  width: 64px;
+  height: 40px;
+  align-items: center;
+  justify-content: flex-end;
+  margin-right: 12px;
+  color: #800000;
+  font-size: 16px;
+  white-space: nowrap;
+}
+
+.name-input {
+  width: 300px;
+  padding: 8px;
+  font-size: 16px;
+  background-color: #ffffff;
+  border-color: #020303;
+  border-radius: 8px;
+}
+
+.comment-input {
+  width: 100%;
+  height: 80px;
+  padding: 8px;
+  font-size: 16px;
+  background-color: #ffffff;
+  border-color: #020303;
+  border-radius: 8px;
+  margin-right: 12px;
+  resize: vertical; /* 縦方向にのみ変更可能 */
+}
+
+.submit-button {
+  background-color: #800000;
+  color: #ffffff;
+  font-size: 16px;
+  padding: 8px;
+  border-radius: 5px;
+  border-style: none;
+}
+
+.submit-button:hover {
+  background-color: #de1c22;
+  cursor: pointer;
+}
+
+/* ===== いいね機能のスタイル ===== */
+.like-container {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  margin-top: 8px;
+}
+
+.like-button {
+  display: flex;
+  align-items: center;
+}
+
+.like-button:hover {
+  cursor: pointer;
+}
+
+.like-img {
+  width: 24px;
+  height: 24px;
+  margin-right: 4px;
+}
+
+.like-count {
+  font-size: 16px;
+  color: #800000;
+}
+/* ===== フッターのスタイル ===== */
+footer {
+  text-align: center;
+  background-color: #800000;
+  color: #ffffff;
+  padding: 10px;
+}
+@keyframes zoom_in {
+  100% {
+    transform: scale(1);
+  }
+}
+@keyframes zoom_in {
+  100% {
+    transform: scale(1);
+  }
+}
+@keyframes zoom_in {
+  100% {
+    transform: scale(1);
+  }
+}
+@keyframes zoom_in {
+  from {
+    transform: scale(0.4);
+  }
+  to {
+    transform: scale(1);
+  }
+}
+.thread-btn {
+  display: inline-block;
+  padding: 12px 24px;
+  background-color: #800000;   /* サイト全体と同じえんじ色にしてみました */
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 30px;
+  box-shadow: 0 4px 0 #4d0000; /* 濃い影で立体的に */
+  transition: 0.2s;
+}
+
+.thread-btn:hover {
+  transform: translateY(2px);
+  box-shadow: 0 2px 0 #4d0000;
+  background-color: #de1c22;   /* 送信ボタンと同じ赤色に変化 */
+}

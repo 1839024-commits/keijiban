@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="https://content.lifeistech-lesson.jp/Curriculum_materials/Original/global.css" type="text/css">
+  <link rel="stylesheet" href="style.css" type="text/css">
+ <script src="initialize.js"></script>
+</head>
+<body>
+  <p>安価のスレだよ！！</p>
+<section>
+  <h2></h2>
+  <p>
+  </p>
+</section>
+<section class="comment-container">
+  <h2>お前らのコメント</h2>
+  <div class="frame">
+    <!-- 表示欄 -->
+    <div id="comments">
+      <!-- ここに入力内容が追加される -->
+    </div>
+    <!-- 送信フォーム -->
+    <form id="form">
+      <h3 class="comment-title">コメントを書く</h3>
+      <div class="form-frame">
+        <div class="form-fields">
+          <div class="form-field">
+            <label class="label-wrapper">名前</label>
+            <input class="name-input" id="name">
+          </div>
+          <div class="form-field">
+            <label class="label-wrapper">コメント</label>
+            <textarea class="comment-input" id="comment"></textarea>
+          </div>
+        </div>
+        <button type="button" class="submit-button" onclick="submitButton()">送信</button>
+      </div>
+    </form>
+  </div>
+</section>
+<!--フッター-->
+<footer>
+  &copy; 2026 みんなでお話するにょ
+</footer>
+<p><a href="index.html" class="thread-btn">トップページに戻る</a></p>
+<script>const PAGE_ID = "annaka";</script>
+  <script src="script.js"></script>
+</body>
+</html>
